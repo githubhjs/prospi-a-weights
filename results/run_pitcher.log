@@ -1,0 +1,9 @@
+pitcher stuff S1 Y-1..Y-3 [0.405, 0.352, 0.243] 2.04
+pitcher stuff S2 Y..Y-2 [0.247, 0.312, 0.441] 1.99
+pitcher stuff all Y-1..Y-3 [0.395, 0.368, 0.237] 2.062
+pitcher control S1 Y-1..Y-5 [0.387, 0.26, 0.18, 0.123, 0.05] 2.735
+pitcher control S2 Y..Y-3 [0.268, 0.29, 0.215, 0.226] 2.624
+pitcher control all Y..Y-4 [0.174, 0.312, 0.215, 0.197, 0.102] 2.735
+pitcher stamina S1 Y-1..Y-3 [0.411, 0.257, 0.332] 2.194
+pitcher stamina S2 Y-1..Y-2 [0.627, 0.373] 1.995
+pitcher stamina all Y-1..Y-3 [0.478, 0.266, 0.256] 2.088

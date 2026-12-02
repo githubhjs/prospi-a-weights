@@ -1,0 +1,126 @@
+{
+  "pitcher.stuff": {
+    "metric": "K%",
+    "shrink": 150.0,
+    "pooled": false,
+    "S1": {
+      "best_window": "Y-1..Y-3",
+      "weights": [
+        0.405,
+        0.352,
+        0.243
+      ],
+      "cv_rmse": 2.04,
+      "n": 371
+    },
+    "S2": {
+      "best_window": "Y..Y-2",
+      "weights": [
+        0.247,
+        0.312,
+        0.441
+      ],
+      "cv_rmse": 1.99,
+      "n": 321
+    },
+    "all": {
+      "best_window": "Y-1..Y-3",
+      "weights": [
+        0.395,
+        0.368,
+        0.237
+      ],
+      "cv_rmse": 2.062,
+      "n": 666
+    }
+  },
+  "pitcher.control": {
+    "metric": "-BB%",
+    "shrink": 60.0,
+    "pooled": true,
+    "S1": {
+      "best_window": "Y-1..Y-5",
+      "weights": [
+        0.387,
+        0.26,
+        0.18,
+        0.123,
+        0.05
+      ],
+      "cv_rmse": 2.735,
+      "n": 372
+    },
+    "S2": {
+      "best_window": "Y..Y-3",
+      "weights": [
+        0.268,
+        0.29,
+        0.215,
+        0.226
+      ],
+      "cv_rmse": 2.624,
+      "n": 322
+    },
+    "all": {
+      "best_window": "Y..Y-4",
+      "weights": [
+        0.174,
+        0.312,
+        0.215,
+        0.197,
+        0.102
+      ],
+      "cv_rmse": 2.735,
+      "n": 716
+    }
+  },
+  "pitcher.stamina": {
+    "metric": "IP/G",
+    "shrink": 150.0,
+    "pooled": false,
+    "S1": {
+      "best_window": "Y-1..Y-3",
+      "weights": [
+        0.411,
+        0.257,
+        0.332
+      ],
+      "cv_rmse": 2.194,
+      "n": 170
+    },
+    "S2": {
+      "best_window": "Y-1..Y-2",
+      "weights": [
+        0.627,
+        0.373
+      ],
+      "cv_rmse": 1.995,
+      "n": 133
+    },
+    "all": {
+      "best_window": "Y-1..Y-3",
+      "weights": [
+        0.478,
+        0.266,
+        0.256
+      ],
+      "cv_rmse": 2.088,
+      "n": 303
+    }
+  },
+  "batter.meet": {
+    "metric": "AVG",
+    "shrink": 400.0,
+    "pooled": true
+  },
+  "batter.power": {
+    "metric": "ISO",
+    "shrink": 60.0,
+    "pooled": true
+  },
+  "batter.speed": {
+    "metric": "(SB+3B)/PA",
+    "shrink": 60.0,
+    "pooled": true
+  }
+}
